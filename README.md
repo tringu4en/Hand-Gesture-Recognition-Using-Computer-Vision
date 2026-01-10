@@ -50,6 +50,9 @@ Built with **Google MediaPipe** and **OpenCV**, the system detects hand landmark
     * Hold a gesture for approximately 1 second (20 frames) to register the character.
     * The recognized text will appear on the screen and be spoken automatically.
     * Press `q` to exit the application.
+    * Holding "Number 5 gesture" will start the word assembles function
+    * Any words after that used to make a word
+    * Stop by holding "Number 5 gesture" again, and program will sound that word.
 
 ## Project Structure
 * `main.py`: The core application script handling video capture, inference, and TTS logic.
