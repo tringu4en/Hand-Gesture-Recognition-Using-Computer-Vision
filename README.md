@@ -23,7 +23,8 @@ Built with **Google MediaPipe** and **OpenCV**, the system detects hand landmark
 
 1.  Clone the repository:
     ```bash
-    git clone [https://github.com/YourUsername/Hand-Gesture-Recognition.git](https://github.com/YourUsername/Hand-Gesture-Recognition.git)
+    git clone [https://github.com/tringu4en/Hand-Gesture-Recognition.git](https://github.com/tringu4en/Hand-Gesture-Recognition.git)
+    git clone [https://github.com/tringu4en/Hand-Gesture-Recognition.git](https://github.com/tringu4en/Hand-Gesture-Recognition.git)
     ```
 2.  Install the required dependencies:
     ```bash
