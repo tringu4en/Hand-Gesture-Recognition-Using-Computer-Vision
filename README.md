@@ -9,9 +9,7 @@ Built with **Google MediaPipe** and **OpenCV**, the system detects hand landmark
 * **Real-Time Recognition:** Utilizes MediaPipe's optimized `GestureRecognizer` task for low-latency performance.
 * **Noise Reduction & Stability:** Implements a custom "stability check" algorithm that requires a gesture to be held for 20 consecutive frames before registering. This prevents flickering and false positives.
 * **Text-to-Speech (TTS):** Integrated `pyttsx3` engine to vocalize the constructed sentences immediately.
-* **Dynamic Editing:** Includes special gesture commands:
-    * `Space`: Adds a whitespace between words.
-    * `Del`: Deletes the last character for error correction.
+* **Dynamic Editing:** Can create any words from individual letters
 
 ## Tech Stack
 * **Language:** Python 3.x
@@ -49,10 +47,17 @@ Built with **Google MediaPipe** and **OpenCV**, the system detects hand landmark
     * Show your hand to the camera.
     * Hold a gesture for approximately 1 second (20 frames) to register the character.
     * The recognized text will appear on the screen and be spoken automatically.
-    * Press `q` to exit the application.
     * Holding "Number 5 gesture" will start the word assembles function
-    * Any words after that used to make a word
+    * Any letters after that used to make a word
     * Stop by holding "Number 5 gesture" again, and program will sound that word.
+
+ 4.  **Shortcut:**
+   # a is run
+   # z is stop
+   # e is switch to English
+   # v is switch to Vietnamese
+   # t is start typing
+   # f is shut down completely, cannot be reopened
 
 ## Project Structure
 * `main.py`: The core application script handling video capture, inference, and TTS logic.
