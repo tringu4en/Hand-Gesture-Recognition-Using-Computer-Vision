@@ -1,2 +1,48 @@
-# Hand-Gesture-Recognition-Using-Computer-Vision
-Developed a real-time translation system for deaf-mute communication using Raspberry Pi 4, MediaPipe and OpenCV to recognize complex hand gestures from a custom dataset. Synthesized a full-stack solution that translates gestures into audible speech in real-time to facilitate community integration.
+# Real-Time Hand Gesture to Speech Translator
+
+## Overview
+This project is an assistive technology application designed to facilitate communication for the deaf and mute community. It uses Computer Vision and Machine Learning to translate hand gestures into text and audible speech in real-time.
+
+Built with **Google MediaPipe** and **OpenCV**, the system detects hand landmarks, classifies gestures into alphabets, and constructs sentences that are spoken aloud using a Text-to-Speech (TTS) engine.
+
+## Key Features
+* **Real-Time Recognition:** Utilizes MediaPipe's optimized `GestureRecognizer` task for low-latency performance.
+* **Noise Reduction & Stability:** Implements a custom "stability check" algorithm that requires a gesture to be held for 20 consecutive frames before registering. This prevents flickering and false positives.
+* **Text-to-Speech (TTS):** Integrated `pyttsx3` engine to vocalize the constructed sentences immediately.
+* **Dynamic Editing:** Includes special gesture commands:
+    * `Space`: Adds a whitespace between words.
+    * `Del`: Deletes the last character for error correction.
+
+## Tech Stack
+* **Language:** Python 3.x
+* **Vision Framework:** MediaPipe, OpenCV (`cv2`)
+* **Audio Engine:** pyttsx3
+* **Model:** Custom trained `gesture_recognizer.task` (MediaPipe Task Bundle)
+
+## Installation
+
+1.  Clone the repository:
+    ```bash
+    git clone [https://github.com/YourUsername/Hand-Gesture-Recognition.git](https://github.com/YourUsername/Hand-Gesture-Recognition.git)
+    ```
+2.  Install the required dependencies:
+    ```bash
+    pip install opencv-python mediapipe pyttsx3
+    ```
+
+## Usage
+
+1.  Ensure the model file `gesture_recognizer.task` is in the same directory as the script.
+2.  Run the application:
+    ```bash
+    python main.py
+    ```
+3.  **Operation:**
+    * Show your hand to the camera.
+    * Hold a gesture for approximately 1 second (20 frames) to register the character.
+    * The recognized text will appear on the screen and be spoken automatically.
+    * Press `q` to exit the application.
+
+## Project Structure
+* `main.py`: The core application script handling video capture, inference, and TTS logic.
+* `gesture_recognizer.task`: The pre-trained machine learning model bundle used for gesture classification.
