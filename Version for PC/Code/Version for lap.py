@@ -14,7 +14,7 @@ import cv2
 import mediapipe as mp
 
 import os
-#import gTTS
+from gtts import gTTS
 from time import sleep
 
 from mediapipe.tasks import python
@@ -502,4 +502,5 @@ def main():
 
 
 if __name__ == '__main__':
+
   main()
