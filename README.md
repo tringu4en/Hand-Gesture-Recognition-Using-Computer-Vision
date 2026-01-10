@@ -52,12 +52,12 @@ Built with **Google MediaPipe** and **OpenCV**, the system detects hand landmark
     * Stop by holding "Number 5 gesture" again, and program will sound that word.
 
  4.  **Shortcut:**
-   # a is run
-   # z is stop
-   # e is switch to English
-   # v is switch to Vietnamese
-   # t is start typing
-   # f is shut down completely, cannot be reopened
+   * a is run
+   * z is stop
+   * e is switch to English
+   * v is switch to Vietnamese
+   * t is start typing
+   * f is shut down completely, cannot be reopened
 
 ## Project Structure
 * `main.py`: The core application script handling video capture, inference, and TTS logic.
