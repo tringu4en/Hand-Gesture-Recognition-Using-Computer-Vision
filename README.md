@@ -16,21 +16,28 @@ Built with **Google MediaPipe** and **OpenCV**, the system detects hand landmark
 ## Tech Stack
 * **Language:** Python 3.x
 * **Vision Framework:** MediaPipe, OpenCV (`cv2`)
-* **Audio Engine:** pyttsx3
+* **Audio Engine:** gTTS (Google Text-to-Speech)
 * **Model:** Custom trained `gesture_recognizer.task` (MediaPipe Task Bundle)
+* **Standard Libraries:** `argparse`, `sys`, `time`, `os`
 
 ## Installation
 
-1.  Clone the repository:
+1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/tringu4en/Hand-Gesture-Recognition.git](https://github.com/tringu4en/Hand-Gesture-Recognition.git)
-    git clone [https://github.com/tringu4en/Hand-Gesture-Recognition.git](https://github.com/tringu4en/Hand-Gesture-Recognition.git)
-    ```
-2.  Install the required dependencies:
-    ```bash
-    pip install opencv-python mediapipe pyttsx3
+    git clone [https://github.com/tringu4en/Hand-Gesture-Recognition-Using-Computer-Vision.git](https://github.com/tringu4en/Hand-Gesture-Recognition-Using-Computer-Vision.git)
     ```
 
+2.  **Navigate to the Code directory:**
+    *Note: Quotes are required because the folder names contain spaces.*
+    ```bash
+    cd "Hand-Gesture-Recognition-Using-Computer-Vision/Version for PC/Code"
+    ```
+
+3.  **Install dependencies:**
+    *Note: This project requires `gTTS` for audio and `mediapipe` for vision.*
+    ```bash
+    pip install opencv-python mediapipe gTTS
+    ```
 ## Usage
 
 1.  Ensure the model file `gesture_recognizer.task` is in the same directory as the script.
