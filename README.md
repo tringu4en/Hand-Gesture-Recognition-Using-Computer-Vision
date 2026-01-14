@@ -1,5 +1,8 @@
 # Real-Time Hand Gesture to Speech Translator
 
+[![Project Status: Prototype Completed](https://img.shields.io/badge/Status-Prototype_Completed-green)](Docs/Report.pdf)
+[![Category: Hardware](https://img.shields.io/badge/Category-Biomedical_Device-blue)](Docs/Report.pdf)
+
 ## Overview
 This project is an assistive technology application designed to facilitate communication for the deaf and mute community. It uses Computer Vision and Machine Learning to translate hand gestures into text and audible speech in real-time.
 
